@@ -52,5 +52,5 @@ typedef enum
 typedef struct
 {
     wifi_pkt_rx_ctrl_t rx_ctrl; /**< 元数据头部 */
-    uint8_t payload[0];         /**< 数据或管理有效载荷。有效载荷的长度由 rx_ctrl.sig_len 描述。内容类型由回调函数的数据包类型参数确定。 */
+    uint8_t payload[256];         /**< 数据或管理有效载荷。有效载荷的长度由 rx_ctrl.sig_len 描述。内容类型由回调函数的数据包类型参数确定。 */
 } wifi_promiscuous_pkt_t;
